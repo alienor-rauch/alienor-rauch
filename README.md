@@ -3,7 +3,7 @@ French high school student studying **Mathematics** (Aspiring Further Math), **C
 I build open-source tools and explore independent research in **applied mathematics, algorithms and computational modeling**.
 ---
 ## Projects
-* **[Kinetic Buffer Elasticity (KBE)](https://github.com/alienor-rauch/kinetic-buffer-elasticity)** *(In progress)*: Modeling supply-chain domino shortages using recurrence equations and an interactive HTML/JS network simulator.
+* **[Kinetic Buffer Elasticity (KBE)](https://github.com/alienor-rauch/kinetic-buffer-elasticity)**: Modeling supply-chain domino shortages using recurrence equations, Python simulations, and an interactive HTML/JS network simulator.
 
 ## Skills & Toolkit
 * **Code:** Python, JavaScript, HTML5, CSS3, SQL
